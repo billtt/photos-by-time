@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marathon Event Photos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h3>2025上海马拉松（西岸梦中心，29km处）</h3>
+            <p class="subtitle">点按照片查看原图</p>
+        </header>
+
+        <main class="main-content">
+            <!-- Photo Display -->
+            <div class="photo-container">
+                <div class="photo-wrapper" id="photoWrapper">
+                    <img id="mainPhoto" src="" alt="Marathon photo" class="main-photo">
+                    <div class="loading-spinner" id="loadingSpinner">
+                        <div class="spinner"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo Info -->
+            <div class="photo-info">
+                <div class="time-display">
+                    <span class="time-label">拍摄于</span>
+                    <span class="time-value" id="captureTime">--:--:--</span>
+                </div>
+                <div class="date-display">
+                    <span class="date-value" id="captureDate">----/--/--</span>
+                </div>
+                <div class="counter">
+                    <span id="currentIndex">0</span> / <span id="totalPhotos">0</span>
+                </div>
+            </div>
+
+            <!-- Navigation Controls -->
+            <div class="controls">
+                <div class="slider-row">
+                    <button class="nav-btn" id="prevOne" title="Previous photo">
+                        <span class="btn-icon">‹</span>
+                    </button>
+
+                    <!-- Time Slider -->
+                    <div class="slider-container">
+                        <div class="slider-labels">
+                            <span id="startTime">Start</span>
+                            <span id="endTime">End</span>
+                        </div>
+                        <input type="range" id="timeSlider" class="time-slider" min="0" max="100" value="0">
+                    </div>
+
+                    <button class="nav-btn" id="nextOne" title="Next photo">
+                        <span class="btn-icon">›</span>
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>billtt &copy; 2025</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

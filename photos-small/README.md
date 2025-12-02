@@ -1,0 +1,1 @@
+Use the resize_photos.py script in ../scripts to generate preview images into this folder.

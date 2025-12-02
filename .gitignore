@@ -1,0 +1,5 @@
+.claude
+photos.json
+photos/*
+photos-small/*
+!README.md
